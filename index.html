@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de Pedágio</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script defer src="script/script.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Controle de Pedágio</h1>
+
+        <form id="formPedagio">
+            <label>Placa do Veículo:</label>
+            <input type="text" id="placa" required placeholder="ABC-1234">
+
+            <label>Hora de Entrada (Parada A):</label>
+            <input type="time" id="horaEntrada" required>
+
+            <label>Hora de Saída (Parada B):</label>
+            <input type="time" id="horaSaida" required>
+
+            <button type="submit">Gerar Ticket</button>
+        </form>
+
+        <div id="ticket"></div>
+
+        <button id="fecharCaixa" class="hidden">Fechar Caixa</button>
+
+        <div id="relatorio" class="hidden"></div>
+    </div>
+</body>
+</html>
